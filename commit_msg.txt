@@ -1,0 +1,7 @@
+feat: football player detection project with YOLO11m
+
+- Train/inference scripts for image, video, GIF detection
+- Dataset expanded from 612 to 1000+ images (HuggingFace + manual annotation)
+- Color-preserving training (hsv_h=0.0) for better player/referee discrimination
+- Enhanced inference with high-res and tiled mode
+- Complete annotation pipeline (pre-label + LabelImg correction + auto split)
